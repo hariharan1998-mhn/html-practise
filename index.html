@@ -1,185 +1,311 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Student Registration & Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<!-- ================= SKILLS & EDUCATION ================= -->
 
-    <!-- Header -->
-    <header>
-        <h1>Student Portfolio</h1>
-        <h3>Learning Web Development</h3>
-        <p>Hello! I am a passionate student interested in technology and software development.</p>
-    </header>
+<section class="tables-section">
 
-    <!-- Navigation -->
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <!-- Skills -->
 
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am currently pursuing my degree and have a strong interest
-            in web development, programming, and problem-solving.
-            My goal is to become a full-stack developer and contribute
-            to innovative technology solutions.
-        </p>
-    </section>
+    <div class="table-box" id="skills">
 
-    <!-- Skills Table -->
-    <section id="skills">
-        <h2>Skills</h2>
+        <h2>
+            <i class="fa-solid fa-code"></i>
+            Skills
+        </h2>
 
         <table>
-            <tr>
-                <th>Skill Name</th>
-                <th>Category</th>
-                <th>Experience Level</th>
-                <th>Duration</th>
-            </tr>
 
-            <tr>
-                <td>HTML</td>
-                <td>Frontend</td>
-                <td>Intermediate</td>
-                <td>1 Year</td>
-            </tr>
+            <thead>
 
-            <tr>
-                <td>CSS</td>
-                <td>Frontend</td>
-                <td>Intermediate</td>
-                <td>1 Year</td>
-            </tr>
+                <tr>
+                    <th>Skill Name</th>
+                    <th>Category</th>
+                    <th>Experience Level</th>
+                    <th>Duration</th>
+                </tr>
 
-            <tr>
-                <td>JavaScript</td>
-                <td>Frontend</td>
-                <td>Beginner</td>
-                <td>6 Months</td>
-            </tr>
+            </thead>
 
-            <tr>
-                <td>Python</td>
-                <td>Programming</td>
-                <td>Intermediate</td>
-                <td>1 Year</td>
-            </tr>
+            <tbody>
 
-            <tr>
-                <td>SQL</td>
-                <td>Database</td>
-                <td>Beginner</td>
-                <td>6 Months</td>
-            </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Frontend</td>
+                    <td>Beginner</td>
+                    <td>1 Month</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>Frontend</td>
+                    <td>Beginner</td>
+                    <td>1 Month</td>
+                </tr>
+
+                <tr>
+                    <td>Figma</td>
+                    <td>UI Design</td>
+                    <td>Beginner</td>
+                    <td>2 Weeks</td>
+                </tr>
+
+                <tr>
+                    <td>Photoshop</td>
+                    <td>Graphic Design</td>
+                    <td>Intermediate</td>
+                    <td>6 Months</td>
+                </tr>
+
+                <tr>
+                    <td>Procurement</td>
+                    <td>Supply Chain</td>
+                    <td>Intermediate</td>
+                    <td>2 Years</td>
+                </tr>
+
+            </tbody>
 
         </table>
-    </section>
+
+    </div>
 
     <!-- Education -->
-    <section id="education">
-        <h2>Education</h2>
+
+    <div class="table-box" id="education">
+
+        <h2>
+            <i class="fa-solid fa-user-graduate"></i>
+            Education
+        </h2>
 
         <table>
-            <tr>
-                <th>Course Name</th>
-                <th>Institute</th>
-                <th>Year</th>
-                <th>Grade</th>
-            </tr>
 
-            <tr>
-                <td>B.Tech</td>
-                <td>ABC College</td>
-                <td>2024</td>
-                <td>85%</td>
-            </tr>
+            <thead>
 
-            <tr>
-                <td>PUC</td>
-                <td>XYZ College</td>
-                <td>2020</td>
-                <td>88%</td>
-            </tr>
+                <tr>
+                    <th>Course</th>
+                    <th>Institute</th>
+                    <th>Year</th>
+                    <th>Grade</th>
+                </tr>
 
-            <tr>
-                <td>SSLC</td>
-                <td>XYZ School</td>
-                <td>2018</td>
-                <td>90%</td>
-            </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>SSLC</td>
+                    <td>ABC School</td>
+                    <td>2015</td>
+                    <td>85%</td>
+                </tr>
+
+                <tr>
+                    <td>HSC</td>
+                    <td>XYZ School</td>
+                    <td>2017</td>
+                    <td>82%</td>
+                </tr>
+
+                <tr>
+                    <td>B.E Mechanical</td>
+                    <td>ABC College</td>
+                    <td>2021</td>
+                    <td>75%</td>
+                </tr>
+
+            </tbody>
 
         </table>
-    </section>
 
-    <!-- Contact Form -->
-    <section id="contact">
-        <h2>Contact Form</h2>
+    </div>
 
-        <form>
+</section>
 
-            <label>Full Name</label>
-            <input type="text">
+<!-- ================= CONTACT ================= -->
 
-            <label>Email</label>
-            <input type="email">
+<section class="contact" id="contact">
 
-            <label>Phone Number</label>
-            <input type="tel">
+    <h2>
+        <i class="fa-solid fa-envelope"></i>
+        Contact Me
+    </h2>
 
-            <label>Date of Birth</label>
-            <input type="date">
+    <form>
 
-            <label>Gender</label><br>
+        <div class="form-row">
 
-            <input type="radio" name="gender"> Male
-            <input type="radio" name="gender"> Female
-            <input type="radio" name="gender"> Other
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name">
+            </div>
 
-            <br><br>
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
 
-            <label>Skills Interested In</label><br>
+            <div class="input-box">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your phone number">
+            </div>
 
-            <input type="checkbox"> Web Development
-            <input type="checkbox"> AI
-            <input type="checkbox"> Data Science
+        </div>
 
-            <br><br>
+        <div class="form-row">
 
-            <label>Preferred Course</label>
+            <div class="input-box">
+                <label>Date of Birth</label>
+                <input type="date">
+            </div>
 
-            <select>
-                <option>Web Development</option>
-                <option>Python Programming</option>
-                <option>Data Science</option>
-            </select>
+            <div class="input-box">
+                <label>Gender</label>
 
-            <br><br>
+                <div class="radio-group">
 
-            <label>Message</label>
+                    <label><input type="radio" name="gender"> Male</label>
 
-            <textarea rows="5"></textarea>
+                    <label><input type="radio" name="gender"> Female</label>
 
-            <br><br>
+                    <label><input type="radio" name="gender"> Other</label>
 
-            <button type="submit">Submit</button>
-            <button type="reset">Reset</button>
+                </div>
 
-        </form>
-    </section>
+            </div>
 
-    <!-- Footer -->
-    <footer>
-        <p>Email: student@email.com</p>
-        <p>LinkedIn | GitHub | Instagram</p>
-        <p>© 2025 Student Portfolio</p>
-    </footer>
+        </div>
+
+        <div class="form-row">
+
+            <div class="input-box">
+
+                <label>Skills Interested In</label>
+
+                <div class="check-group">
+
+                    <label><input type="checkbox"> HTML</label>
+
+                    <label><input type="checkbox"> CSS</label>
+
+                    <label><input type="checkbox"> JavaScript</label>
+
+                    <label><input type="checkbox"> Figma</label>
+
+                    <label><input type="checkbox"> Photoshop</label>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="form-row">
+
+            <div class="input-box">
+
+                <label>Preferred Course</label>
+
+                <select>
+
+                    <option>Select Course</option>
+
+                    <option>HTML & CSS</option>
+
+                    <option>UI/UX Design</option>
+
+                    <option>JavaScript</option>
+
+                    <option>React</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="form-row">
+
+            <div class="input-box">
+
+                <label>Message / Comments</label>
+
+                <textarea rows="6" placeholder="Write your message"></textarea>
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button class="submit-btn" type="submit">
+                Submit
+            </button>
+
+            <button class="reset-btn" type="reset">
+                Reset
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+
+            <h3>Contact Information</h3>
+
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+
+            <p><i class="fa-solid fa-envelope"></i> hariharan@email.com</p>
+
+            <p><i class="fa-solid fa-location-dot"></i> Chennai, Tamil Nadu</p>
+
+        </div>
+
+        <div>
+
+            <h3>Follow Me</h3>
+
+            <p>
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </p>
+
+            <p>
+                <i class="fab fa-github"></i> GitHub
+            </p>
+
+            <p>
+                <i class="fab fa-instagram"></i> Instagram
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>About This Site</h3>
+
+            <p>
+                This portfolio was designed using HTML5,
+                CSS3 and Figma.
+            </p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 Hariharan. All Rights Reserved.
+    </p>
+
+</footer>
 
 </body>
 </html>
